@@ -1,4 +1,4 @@
-# Bitext Customer Service Data Analyst Agent
+# Bitext Customer Service Data Analyst Agent - Adi Sanduri
 
 A LangGraph ReAct agent that answers questions about the [Bitext Customer Service dataset](https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset). Supports structured queries (counts, examples, distributions), open-ended synthesis, and gracefully declines out-of-scope questions. Tools are also exposed via a FastMCP server.
 
